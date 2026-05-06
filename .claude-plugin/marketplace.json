@@ -1,0 +1,32 @@
+{
+  "name": "cc-claude-code-techniques",
+  "owner": {
+    "name": "yt-hsgw"
+  },
+  "metadata": {
+    "description": "Claude Codeの並行エージェント運用、Skills、Hooks、Worktrees、MCP、TDD、レビューを実務品質で適用するプラグイン。"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-techniques",
+      "source": "./plugins/claude-code-techniques",
+      "description": "Claude CodeをPM・開発者・相互レビュー体制で運用するための実践テクニックスキル。",
+      "version": "1.0.0",
+      "author": {
+        "name": "yt-hsgw"
+      },
+      "repository": "https://github.com/yt-hsgw/cc-claude-code-techniques",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "claude-code",
+        "agents",
+        "skills",
+        "hooks",
+        "worktrees",
+        "tdd",
+        "review"
+      ]
+    }
+  ]
+}
